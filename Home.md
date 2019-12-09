@@ -7,6 +7,7 @@
 Contact Info:
 ### Projects
 * Revamp Website 
+* OpenLDAP 
 ## Board
 ### Projects
 * Simplify Mission Statement
