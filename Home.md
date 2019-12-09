@@ -9,7 +9,7 @@ Contact Info:
 * Revamp Website 
 ## Board
 ### Projects
-* simplify mission statement
+* Simplify Mission Statement
 
 ## Facility Management Committee:
 Contact Info:
