@@ -8,7 +8,7 @@
 * Board 
      * simplify mission statement
 * Facility Management 
-     * Cleaning and Maintenance of space  
+     * Cleaning and Maintenance of space ( we need to organize another cleanup )
 * Marketing Committee
      * figure out how to publicize our events (tuesdays need a facelift now that they're becoming a thing and are 'family friendly')
      * figure out how to publicize our tools (we have many new ones!)
