@@ -4,20 +4,20 @@
 
 
 WebDev Committee 
-   Contact Info:
-   Projects:
+   Contact Info
+   Projects
      * Revamp Website 
-Board:
-   Projects:
+Board
+   Projects
      * simplify mission statement
 
 Facility Management Committee:
-   Contact Info:
-   Projects:
+   Contact Info
+   Projects
      * Cleaning and Maintenance of space ( we need to organize another cleanup )
 Marketing Committee
-   Contact Info:
-   Projects:
+   Contact Info
+   Projects
      * figure out how to publicize our events (tuesdays need a facelift now that they're becoming a thing and are 'family friendly')
      * figure out how to publicize our tools (we have many new ones!)
      * figure out how to fix the brand
