@@ -5,8 +5,10 @@
 
 ## Technical Committee 
 Contact Info:
+
 ### Projects
 * Revamp Website 
+    * Members: Plinko, jonfen, HappyViki
 * OpenLDAP 
 ## Board
 ### Projects
