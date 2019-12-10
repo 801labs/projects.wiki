@@ -11,7 +11,7 @@ Contact Info:
     * Members: Plinko, jonfen, HappyViki
 * OpenLDAP and sync wifi with radius/LDAP system.
 * Procure Laptops for laptop rack
-* Build RFID System to the laptop rack
+* Build RFID System to the laptop rack work with facility managment committee
 * Whiteboard Raspberry PI
 * Access to photos801
 * IRC admin/bouncer/moderator
