@@ -41,3 +41,8 @@ Contact Info:
 * figure out how to publicize our events (tuesdays need a facelift now that they're becoming a thing and are 'family friendly')
 * figure out how to publicize our tools (we have many new ones!)
 * figure out how to fix the brand
+## Education and Events Committee
+Contact Info:
+## Projects 
+* Need event manager
+* Need class and content manager 
