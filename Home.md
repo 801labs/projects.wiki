@@ -7,7 +7,7 @@
 * Simplify Mission Statement
 ## Member Committee
 ### Projects
-* Get a member only slack
+* Get a member only channel in slack
 ## Technical Committee 
 Contact Info:
 ### Projects
