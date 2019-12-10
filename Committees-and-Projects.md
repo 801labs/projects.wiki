@@ -1,5 +1,3 @@
-# Committees and Projects
-
 ### This is page is to show all of the committees and projects that are run at 801 labs. It contains contact information for the committee chairs and their current projects. 
 
 ## Board
