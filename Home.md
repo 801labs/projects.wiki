@@ -11,7 +11,7 @@ Contact Info:
     * Members: Plinko, jonfen, HappyViki
 * OpenLDAP and sync wifi with radius/LDAP system.
 * Procure Laptops for laptop rack
-* Build RFID System to the laptop rack work with facility managment committee
+* Build RFID System to the laptop rack
 * Whiteboard Raspberry PI
 * Access to photos801
 * IRC admin/bouncer/moderator
@@ -33,7 +33,7 @@ Contact Info:
 * Replace broken ceiling tiles
 * Pull out locker and place in "member storage"
 * Add locks to all the rooms, keyed to the front door locks
-* RFID on all doors ( the better solution to access management ) work with technical committee
+* RFID on all doors ( the better solution to access management ) 
 ## Marketing Committee
 Contact Info:
 ### Projects
