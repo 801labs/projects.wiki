@@ -20,6 +20,7 @@ Contact Info:
 * Access to photos801
 * IRC admin/bouncer/moderator
 * LANCache setup
+* Re-wire the server rack and clean up IT equipment
 ## Financial Management Committee:
 Contact Info:
 ### Projects
@@ -28,7 +29,6 @@ Contact Info:
 Contact Info:
 ### Projects
 * Cleaning and Maintenance of space ( we need to organize another cleanup )
-* Re-wire the server rack and clean up IT equipment
 * Run Ducting from server room to kitchen
 * Re-paint the walls
 * Replace broken ceiling tiles
