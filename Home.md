@@ -9,15 +9,30 @@ Contact Info:
 ### Projects
 * Revamp Website 
     * Members: Plinko, jonfen, HappyViki
-* OpenLDAP 
+* OpenLDAP and sync wifi with radius/LDAP system.
+* Procure Laptops for laptop rack
+* Build RFID System to the laptop rack
+* Whiteboard Raspberry PI
+* Access to photos801
+* IRC admin/bouncer/moderator
 ## Board
 ### Projects
 * Simplify Mission Statement
-
+## Financial Management Committee:
+Contact Info:
+### Projects
+* Setup Quickbooks
 ## Facility Management Committee:
 Contact Info:
 ### Projects
 * Cleaning and Maintenance of space ( we need to organize another cleanup )
+* Re-wire the server rack and clean up IT equipment
+* Run Ducting from server room to kitchen
+* Re-paint the walls
+* Replace broken ceiling tiles
+* Pull out locker and place in "member storage"
+* Add locks to all the rooms, keyed to the front door locks
+* RFID on all doors ( the better solution to access management )
 ## Marketing Committee
 Contact Info:
 ### Projects
