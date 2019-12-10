@@ -15,6 +15,7 @@ Contact Info:
 * Whiteboard Raspberry PI
 * Access to photos801
 * IRC admin/bouncer/moderator
+* LANCache setup
 ## Board
 ### Projects
 * Simplify Mission Statement
@@ -32,7 +33,7 @@ Contact Info:
 * Replace broken ceiling tiles
 * Pull out locker and place in "member storage"
 * Add locks to all the rooms, keyed to the front door locks
-* RFID on all doors ( the better solution to access management )
+* RFID on all doors ( the better solution to access management ) work with technical committee
 ## Marketing Committee
 Contact Info:
 ### Projects
