@@ -13,7 +13,7 @@ Contact Info:
 ### Projects
 * Revamp Website 
     * Members: Plinko, jonfen, HappyViki
-* OpenLDAP and sync wifi with radius/LDAP system.
+* OpenLDAP ( or similar solution ) and sync wifi with radius server/LDAP ( more secure wifi and centralized user management system )
 * Procure Laptops for laptop rack
 * Build RFID System to the laptop rack
 * Whiteboard Raspberry PI
