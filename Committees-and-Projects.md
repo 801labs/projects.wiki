@@ -42,5 +42,4 @@ Contact Info:
 ## Education and Events Committee
 Contact Info:
 ### Projects 
-* Need event manager
-* Need class and content manager 
+* Need event, class and content manager 
