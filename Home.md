@@ -43,6 +43,6 @@ Contact Info:
 * figure out how to fix the brand
 ## Education and Events Committee
 Contact Info:
-## Projects 
+### Projects 
 * Need event manager
 * Need class and content manager 
