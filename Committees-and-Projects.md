@@ -23,6 +23,12 @@ Contact Info:
 Contact Info:
 ### Projects
 * Setup Quickbooks
+## Safety Committee:
+Contact Info:
+kiyoshigawam, David Freitag, NewGnu
+### Projects
+* Ensure Safety of space and members
+* Provide safety equipment for projects 
 ## Facility Management Committee:
 Contact Info:
 ### Projects
